@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0](https://github.com/verygoodplugins/streamdeck-mcp/compare/v0.2.0...v0.3.0) (2026-04-17)
+
+
+### Features
+
+* **profile:** preserve encoder controller + Stream Deck + XL layout ([#15](https://github.com/verygoodplugins/streamdeck-mcp/issues/15)) ([f4a8402](https://github.com/verygoodplugins/streamdeck-mcp/commit/f4a840219ea7e4ff81e9bec51352518458ce16f9))
+
 ## [0.2.0](https://github.com/verygoodplugins/streamdeck-mcp/compare/v0.1.2...v0.2.0) (2026-03-23)
 
 
